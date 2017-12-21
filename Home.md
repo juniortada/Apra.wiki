@@ -2,7 +2,7 @@
 
 ## Instalação
 
-[Ubuntu](link)
+[Ubuntu](https://github.com/juniortada/Apra/wiki/Instala%C3%A7%C3%A3o-Ubuntu)
 
 ## Requisitos
 
