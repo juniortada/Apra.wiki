@@ -6,7 +6,7 @@ Guia para instalar o APRA e suas dependências no Ubuntu
 
 digite na linha de comando/terminal:
 ```sh
-sudo apt-get install python3-pip
+sudo apt install python3-pip
 ```
 
 **APRA**
