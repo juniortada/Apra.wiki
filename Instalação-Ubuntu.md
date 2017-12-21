@@ -9,9 +9,24 @@ digite na linha de comando/terminal:
 sudo apt install python3-pip
 ```
 
-**flask**:
+**Flask**:
 ```sh
 pip3 install flask
+```
+
+**Sqlalchemy**:
+```sh
+pip3 install sqlalchemy
+```
+
+**Flask-Login**:
+```sh
+pip3 install Flask-Login
+```
+
+**Psycopg2**:
+```sh
+sudo apt install python3-psycopg2
 ```
 
 **APRA**
