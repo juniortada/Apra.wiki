@@ -24,6 +24,11 @@ pip3 install sqlalchemy
 pip3 install Flask-Login
 ```
 
+**Report-lab**:
+```sh
+pip3 install reportlab
+```
+
 **Psycopg2**:
 ```sh
 sudo apt install python3-psycopg2
