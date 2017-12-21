@@ -9,6 +9,11 @@ digite na linha de comando/terminal:
 sudo apt install python3-pip
 ```
 
+**flask**:
+```sh
+pip3 install flask
+```
+
 **APRA**
 ```sh
 sudo pip3 install https://github.com/juniortada/Apra/archive/master.zip
