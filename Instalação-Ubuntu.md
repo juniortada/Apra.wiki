@@ -34,6 +34,11 @@ pip3 install reportlab
 sudo apt install python3-psycopg2
 ```
 
+**Qrcode**:
+```sh
+pip3 install qrcode
+```
+
 **APRA**
 ```sh
 sudo pip3 install https://github.com/juniortada/Apra/archive/master.zip
